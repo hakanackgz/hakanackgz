@@ -24,6 +24,7 @@ düşünerek geliştirmeyi önemsiyorum.
 | Proje | Açıklama |
 |---|---|
 | [react-navigation-main](https://github.com/hakanackgz/react-navigation-main) | React Native ile Drawer, Bottom Tabs ve Native Stack iç içe navigasyon |
+| [projectArct](https://github.com/hakanackgz/projectArct) | TypeScript ile MVVM proje mimarisi, useState / useEffect örnekleri ve Reflex Game |
 
 ### 🌱 Şu an
 
