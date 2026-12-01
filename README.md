@@ -26,9 +26,14 @@ düşünerek geliştirmeyi önemsiyorum.
 | [react-navigation-main](https://github.com/hakanackgz/react-navigation-main) | React Native ile Drawer, Bottom Tabs ve Native Stack iç içe navigasyon |
 | [projectArct](https://github.com/hakanackgz/projectArct) | TypeScript ile MVVM proje mimarisi, useState / useEffect örnekleri ve Reflex Game |
 | [typscriptExample](https://github.com/hakanackgz/typscriptExample) | TypeScript ile tipli component'ler, prop ve veri modelleri |
-| [conntextApi](https://github.com/hakanackgz/conntextApi) | Context API ile gelir-gider takip uygulamasi (giris, kategoriler, harcamalar) |
-| [reduxExample](https://github.com/hakanackgz/reduxExample) | Klasik Redux + Redux Thunk ile not uygulamasi, Drawer navigasyon |
-| [reduxTolkit](https://github.com/hakanackgz/reduxTolkit) | Redux Toolkit ve UI Kitten ile gorev yonetimi uygulamasi |
+| [conntextApi](https://github.com/hakanackgz/conntextApi) | Context API ile gelir–gider takip uygulaması (giriş, kategoriler, harcamalar) |
+| [reduxExample](https://github.com/hakanackgz/reduxExample) | Klasik Redux + Redux Thunk ile not uygulaması, Drawer navigasyon |
+| [reduxTolkit](https://github.com/hakanackgz/reduxTolkit) | Redux Toolkit ve UI Kitten ile görev yönetimi uygulaması |
+| [formExample](https://github.com/hakanackgz/formExample) | Formik + Yup ile form doğrulama, Axios ile API istekleri |
+| [sqlLite](https://github.com/hakanackgz/sqlLite) | SQLite ile telefonda kalıcı veri saklama (ekle, listele, güncelle, sil) |
+| [contacts](https://github.com/hakanackgz/contacts) | SQLite + Redux Toolkit + Formik ile rehber uygulaması |
+| [performance](https://github.com/hakanackgz/performance) | useMemo, useCallback ve React.memo ile performans optimizasyonu |
+| [mobiMarket](https://github.com/hakanackgz/mobiMarket) | API, sepet ve kullanıcı girişi içeren alışveriş uygulaması |
 
 ### 🌱 Şu an
 
