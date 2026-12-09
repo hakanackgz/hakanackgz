@@ -39,6 +39,8 @@ düşünerek geliştirmeyi önemsiyorum.
 | [mobiMarket](https://github.com/hakanackgz/mobiMarket) | API, sepet ve kullanıcı girişi içeren alışveriş uygulaması |
 | [firebase-crud](https://github.com/hakanackgz/firebase-crud) | Firebase Auth + Firestore ile kullanıcı ekleme, listeleme, güncelleme, silme |
 | [whatsapp-ui](https://github.com/hakanackgz/whatsapp-ui) | WhatsApp arayüz klonu (sekmeler, sohbet listesi) |
+| [whatsUpClone](https://github.com/hakanackgz/whatsUpClone) | Firebase ile kayıt / giriş yapılan WhatsApp klonu |
+| [haritadaNotlar](https://github.com/hakanackgz/haritadaNotlar) | Harita, konum ve fotoğrafla konuma not bırakma (Firebase) |
 
 ### 🌱 Şu an
 
