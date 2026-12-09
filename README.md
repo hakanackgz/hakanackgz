@@ -3,24 +3,42 @@
 **Junior Yazılım Geliştirici** · İstanbul
 
 Web sitesi yönetimi ve dijital pazarlama tarafında bir yıl çalıştıktan sonra odağımı
-yazılım geliştirmeye çevirdim. Şu anda **Udemig Full Stack & Mobil Uygulama Geliştirme**
-programında **HTML, CSS, Bootstrap ve SCSS** ile responsive web arayüzleri,
-**React Native** ile de mobil uygulamalar geliştiriyorum.
+yazılım geliştirmeye çevirdim. **Udemig Full Stack & Mobil Uygulama Geliştirme** programında
+**HTML, CSS ve JavaScript** ile başlayıp **React, Redux, TypeScript ve Next.js** ile web
+uygulamaları, **React Native** ile mobil uygulamalar geliştiriyorum. Backend tarafında
+**Node.js, Express, MongoDB ve Firebase** ile çalışıyorum.
 
 Pazarlama geçmişim sayesinde yazdığım kodun kullanıcıya ve işe nasıl dokunduğunu
 düşünerek geliştirmeyi önemsiyorum.
 
 ### 🛠️ Teknolojiler
 
+**Frontend**  
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat&logo=bootstrap&logoColor=white)
 ![Sass](https://img.shields.io/badge/Sass-CC6699?style=flat&logo=sass&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat&logo=bootstrap&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
+
+**React & Mobil**  
 ![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
 ![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat&logo=react&logoColor=61DAFB)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=mysql&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white)
+![Redux](https://img.shields.io/badge/Redux-764ABC?style=flat&logo=redux&logoColor=white)
+![TanStack Query](https://img.shields.io/badge/TanStack_Query-FF4154?style=flat&logo=reactquery&logoColor=white)
+
+**Backend & Veri**  
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=flat&logo=express&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat&logo=firebase&logoColor=black)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat&logo=sqlite&logoColor=white)
+
+**Araçlar**  
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+![Jest](https://img.shields.io/badge/Jest-C21325?style=flat&logo=jest&logoColor=white)
 
 ### 📱 Mobil Projeler (React Native)
 
@@ -28,12 +46,12 @@ düşünerek geliştirmeyi önemsiyorum.
 |---|---|
 | [react-navigation-main](https://github.com/hakanackgz/react-navigation-main) | React Native ile Drawer, Bottom Tabs ve Native Stack iç içe navigasyon |
 | [projectArct](https://github.com/hakanackgz/projectArct) | TypeScript ile MVVM proje mimarisi, useState / useEffect örnekleri ve Reflex Game |
-| [typscriptExample](https://github.com/hakanackgz/typscriptExample) | TypeScript ile tipli component'ler, prop ve veri modelleri |
-| [conntextApi](https://github.com/hakanackgz/conntextApi) | Context API ile gelir–gider takip uygulaması (giriş, kategoriler, harcamalar) |
+| [typescriptExample](https://github.com/hakanackgz/typescriptExample) | TypeScript ile tipli component'ler, prop ve veri modelleri |
+| [contextApi](https://github.com/hakanackgz/contextApi) | Context API ile gelir–gider takip uygulaması (giriş, kategoriler, harcamalar) |
 | [reduxExample](https://github.com/hakanackgz/reduxExample) | Klasik Redux + Redux Thunk ile not uygulaması, Drawer navigasyon |
-| [reduxTolkit](https://github.com/hakanackgz/reduxTolkit) | Redux Toolkit ve UI Kitten ile görev yönetimi uygulaması |
+| [reduxToolkit](https://github.com/hakanackgz/reduxToolkit) | Redux Toolkit ve UI Kitten ile görev yönetimi uygulaması |
 | [formExample](https://github.com/hakanackgz/formExample) | Formik + Yup ile form doğrulama, Axios ile API istekleri |
-| [sqlLite](https://github.com/hakanackgz/sqlLite) | SQLite ile telefonda kalıcı veri saklama (ekle, listele, güncelle, sil) |
+| [sqlite](https://github.com/hakanackgz/sqlite) | SQLite ile telefonda kalıcı veri saklama (ekle, listele, güncelle, sil) |
 | [contacts](https://github.com/hakanackgz/contacts) | SQLite + Redux Toolkit + Formik ile rehber uygulaması |
 | [performance](https://github.com/hakanackgz/performance) | useMemo, useCallback ve React.memo ile performans optimizasyonu |
 | [mobiMarket](https://github.com/hakanackgz/mobiMarket) | API, sepet ve kullanıcı girişi içeren alışveriş uygulaması |
@@ -44,9 +62,9 @@ düşünerek geliştirmeyi önemsiyorum.
 
 ### 🌱 Şu an
 
-- HTML, CSS, Bootstrap ve SCSS ile responsive web siteleri
-- React Native ile mobil uygulama geliştirme
-- JavaScript ve React temellerini güçlendirme
+- React, Next.js ve TypeScript ile web uygulamaları geliştiriyorum
+- React Native ile mobil uygulamalar geliştiriyorum
+- Node.js, Express ve MongoDB ile backend tarafını öğreniyorum
 - Kurs projelerimi düzenli olarak burada paylaşıyorum
 
 ### 🎓 Eğitim
