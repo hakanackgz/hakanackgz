@@ -60,6 +60,13 @@ düşünerek geliştirmeyi önemsiyorum.
 | [whatsUpClone](https://github.com/hakanackgz/whatsUpClone) | Firebase ile kayıt / giriş yapılan WhatsApp klonu |
 | [haritadaNotlar](https://github.com/hakanackgz/haritadaNotlar) | Harita, konum ve fotoğrafla konuma not bırakma (Firebase) |
 
+### 🌐 Web Projeleri
+
+| Proje | Açıklama | Canlı |
+|---|---|---|
+| [udemig-education](https://github.com/hakanackgz/udemig-education) | Sadece HTML ve CSS ile responsive eğitim sitesi (flexbox, hover efektleri, media query) | [Canlı demo](https://hakanackgz.github.io/udemig-education/) |
+| [netflix-clone](https://github.com/hakanackgz/netflix-clone) | HTML ve CSS ile Netflix giriş sayfası klonu (SSS, grid footer, animasyon) | [Canlı demo](https://hakanackgz.github.io/netflix-clone/) |
+
 ### 🌱 Şu an
 
 - React, Next.js ve TypeScript ile web uygulamaları geliştiriyorum
