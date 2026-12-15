@@ -66,6 +66,8 @@ düşünerek geliştirmeyi önemsiyorum.
 |---|---|---|
 | [udemig-education](https://github.com/hakanackgz/udemig-education) | Sadece HTML ve CSS ile responsive eğitim sitesi (flexbox, hover efektleri, media query) | [Canlı demo](https://hakanackgz.github.io/udemig-education/) |
 | [netflix-clone](https://github.com/hakanackgz/netflix-clone) | HTML ve CSS ile Netflix giriş sayfası klonu (SSS, grid footer, animasyon) | [Canlı demo](https://hakanackgz.github.io/netflix-clone/) |
+| [coffee-shop](https://github.com/hakanackgz/coffee-shop) | HTML5 ve CSS3 ile kahve dükkânı sitesi (CSS Grid, animasyonlar) | [Canlı demo](https://hakanackgz.github.io/coffee-shop/) |
+| [amazon-clone](https://github.com/hakanackgz/amazon-clone) | HTML ve CSS ile Amazon ana sayfa klonu (flexbox navbar, kategori kutuları) | [Canlı demo](https://hakanackgz.github.io/amazon-clone/) |
 
 ### 🌱 Şu an
 
