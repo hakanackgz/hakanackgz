@@ -68,6 +68,8 @@ düşünerek geliştirmeyi önemsiyorum.
 | [netflix-clone](https://github.com/hakanackgz/netflix-clone) | HTML ve CSS ile Netflix giriş sayfası klonu (SSS, grid footer, animasyon) | [Canlı demo](https://hakanackgz.github.io/netflix-clone/) |
 | [coffee-shop](https://github.com/hakanackgz/coffee-shop) | HTML5 ve CSS3 ile kahve dükkânı sitesi (CSS Grid, animasyonlar) | [Canlı demo](https://hakanackgz.github.io/coffee-shop/) |
 | [amazon-clone](https://github.com/hakanackgz/amazon-clone) | HTML ve CSS ile Amazon ana sayfa klonu (flexbox navbar, kategori kutuları) | [Canlı demo](https://hakanackgz.github.io/amazon-clone/) |
+| [udemig-education-bootstrap](https://github.com/hakanackgz/udemig-education-bootstrap) | HTML, CSS ve Bootstrap 5 ile responsive eğitim sitesi (navbar, kartlar, form) | [Canlı demo](https://hakanackgz.github.io/udemig-education-bootstrap/) |
+| [emaartech-building](https://github.com/hakanackgz/emaartech-building) | Bootstrap 5 ile inşaat / gayrimenkul firması sitesi (carousel, kartlar, SSS) | [Canlı demo](https://hakanackgz.github.io/emaartech-building/) |
 
 ### 🌱 Şu an
 
