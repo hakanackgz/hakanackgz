@@ -72,6 +72,8 @@ düşünerek geliştirmeyi önemsiyorum.
 | [emaartech-building](https://github.com/hakanackgz/emaartech-building) | Bootstrap 5 ile inşaat / gayrimenkul firması sitesi (carousel, kartlar, SSS) | [Canlı demo](https://hakanackgz.github.io/emaartech-building/) |
 | [udemig-education-scss](https://github.com/hakanackgz/udemig-education-scss) | SCSS ile değişkenler, mixin ve nesting kullanılan eğitim sitesi | [Canlı demo](https://hakanackgz.github.io/udemig-education-scss/) |
 | [jbl-clone](https://github.com/hakanackgz/jbl-clone) | SCSS ile JBL ürün tanıtım sitesi klonu | [Canlı demo](https://hakanackgz.github.io/jbl-clone/) |
+| [noteKeeper](https://github.com/hakanackgz/noteKeeper) | JavaScript ve localStorage ile not ekleme, düzenleme, silme | [Canlı demo](https://hakanackgz.github.io/noteKeeper/) |
+| [qr-menu](https://github.com/hakanackgz/qr-menu) | fetch + ES Modules ile QR menü, kategori filtresi ve detay sayfası | [Canlı demo](https://hakanackgz.github.io/qr-menu/) |
 
 ### 🌱 Şu an
 
