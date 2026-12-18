@@ -70,6 +70,8 @@ düşünerek geliştirmeyi önemsiyorum.
 | [amazon-clone](https://github.com/hakanackgz/amazon-clone) | HTML ve CSS ile Amazon ana sayfa klonu (flexbox navbar, kategori kutuları) | [Canlı demo](https://hakanackgz.github.io/amazon-clone/) |
 | [udemig-education-bootstrap](https://github.com/hakanackgz/udemig-education-bootstrap) | HTML, CSS ve Bootstrap 5 ile responsive eğitim sitesi (navbar, kartlar, form) | [Canlı demo](https://hakanackgz.github.io/udemig-education-bootstrap/) |
 | [emaartech-building](https://github.com/hakanackgz/emaartech-building) | Bootstrap 5 ile inşaat / gayrimenkul firması sitesi (carousel, kartlar, SSS) | [Canlı demo](https://hakanackgz.github.io/emaartech-building/) |
+| [udemig-education-scss](https://github.com/hakanackgz/udemig-education-scss) | SCSS ile değişkenler, mixin ve nesting kullanılan eğitim sitesi | [Canlı demo](https://hakanackgz.github.io/udemig-education-scss/) |
+| [jbl-clone](https://github.com/hakanackgz/jbl-clone) | SCSS ile JBL ürün tanıtım sitesi klonu | [Canlı demo](https://hakanackgz.github.io/jbl-clone/) |
 
 ### 🌱 Şu an
 
