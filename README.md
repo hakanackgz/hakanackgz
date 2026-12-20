@@ -76,6 +76,8 @@ düşünerek geliştirmeyi önemsiyorum.
 | [qr-menu](https://github.com/hakanackgz/qr-menu) | fetch + ES Modules ile QR menü, kategori filtresi ve detay sayfası | [Canlı demo](https://hakanackgz.github.io/qr-menu/) |
 | [e-commerce](https://github.com/hakanackgz/e-commerce) | Sepete ekleme, adet ve toplam fiyat hesaplayan e-ticaret arayüzü | [Canlı demo](https://hakanackgz.github.io/e-commerce/) |
 | [spotify-clone](https://github.com/hakanackgz/spotify-clone) | Shazam API ile şarkı arama ve önizleme dinleme (Spotify arayüzü) | [Canlı demo](https://hakanackgz.github.io/spotify-clone/) |
+| [weather-app](https://github.com/hakanackgz/weather-app) | OpenWeatherMap API ile hava durumu, şehir tamamlama ve koyu tema | [Canlı demo](https://hakanackgz.github.io/weather-app/) |
+| [note-map](https://github.com/hakanackgz/note-map) | Leaflet harita üzerinde konuma not bırakma (Geolocation, localStorage) | [Canlı demo](https://hakanackgz.github.io/note-map/) |
 
 ### 🌱 Şu an
 
