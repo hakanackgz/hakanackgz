@@ -79,6 +79,13 @@ düşünerek geliştirmeyi önemsiyorum.
 | [weather-app](https://github.com/hakanackgz/weather-app) | OpenWeatherMap API ile hava durumu, şehir tamamlama ve koyu tema | [Canlı demo](https://hakanackgz.github.io/weather-app/) |
 | [note-map](https://github.com/hakanackgz/note-map) | Leaflet harita üzerinde konuma not bırakma (Geolocation, localStorage) | [Canlı demo](https://hakanackgz.github.io/note-map/) |
 
+### ⚛️ React Projeleri
+
+| Proje | Açıklama |
+|---|---|
+| [rehber-app](https://github.com/hakanackgz/rehber-app) | React + json-server ile kişi ekleme, arama, güncelleme, silme |
+| [kitap-kurdu](https://github.com/hakanackgz/kitap-kurdu) | React Router DOM ile dinamik ve iç içe rotalı kitap mağazası |
+
 ### 🌱 Şu an
 
 - React, Next.js ve TypeScript ile web uygulamaları geliştiriyorum
