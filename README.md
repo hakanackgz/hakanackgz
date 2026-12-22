@@ -85,6 +85,8 @@ düşünerek geliştirmeyi önemsiyorum.
 |---|---|
 | [rehber-app](https://github.com/hakanackgz/rehber-app) | React + json-server ile kişi ekleme, arama, güncelleme, silme |
 | [kitap-kurdu](https://github.com/hakanackgz/kitap-kurdu) | React Router DOM ile dinamik ve iç içe rotalı kitap mağazası |
+| [context-store](https://github.com/hakanackgz/context-store) | Context API ile kategori filtresi ve sepet işlemleri |
+| [youtube-clone-react](https://github.com/hakanackgz/youtube-clone-react) | React + Tailwind ile YouTube klonu (video, kanal, yorumlar, arama) |
 
 ### 🌱 Şu an
 
