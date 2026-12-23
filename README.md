@@ -87,6 +87,8 @@ düşünerek geliştirmeyi önemsiyorum.
 | [kitap-kurdu](https://github.com/hakanackgz/kitap-kurdu) | React Router DOM ile dinamik ve iç içe rotalı kitap mağazası |
 | [context-store](https://github.com/hakanackgz/context-store) | Context API ile kategori filtresi ve sepet işlemleri |
 | [youtube-clone-react](https://github.com/hakanackgz/youtube-clone-react) | React + Tailwind ile YouTube klonu (video, kanal, yorumlar, arama) |
+| [cryptoplace](https://github.com/hakanackgz/cryptoplace) | Kripto para listesi, arama ve fiyat grafiği |
+| [thunk-sepeti](https://github.com/hakanackgz/thunk-sepeti) | Redux Thunk ile restoran, ürün ve sepet (Yemek Sepeti benzeri) |
 
 ### 🌱 Şu an
 
