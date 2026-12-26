@@ -89,6 +89,8 @@ düşünerek geliştirmeyi önemsiyorum.
 | [youtube-clone-react](https://github.com/hakanackgz/youtube-clone-react) | React + Tailwind ile YouTube klonu (video, kanal, yorumlar, arama) |
 | [cryptoplace](https://github.com/hakanackgz/cryptoplace) | Kripto para listesi, arama ve fiyat grafiği |
 | [thunk-sepeti](https://github.com/hakanackgz/thunk-sepeti) | Redux Thunk ile restoran, ürün ve sepet (Yemek Sepeti benzeri) |
+| [netflix-clone-react](https://github.com/hakanackgz/netflix-clone-react) | Redux Thunk + TMDB API ile film keşfi ve izleme listesi |
+| [job-tracker](https://github.com/hakanackgz/job-tracker) | Redux Toolkit ile iş başvurusu ekleme, düzenleme, filtreleme |
 
 ### 🌱 Şu an
 
