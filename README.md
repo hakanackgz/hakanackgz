@@ -91,6 +91,8 @@ düşünerek geliştirmeyi önemsiyorum.
 | [thunk-sepeti](https://github.com/hakanackgz/thunk-sepeti) | Redux Thunk ile restoran, ürün ve sepet (Yemek Sepeti benzeri) |
 | [netflix-clone-react](https://github.com/hakanackgz/netflix-clone-react) | Redux Thunk + TMDB API ile film keşfi ve izleme listesi |
 | [job-tracker](https://github.com/hakanackgz/job-tracker) | Redux Toolkit ile iş başvurusu ekleme, düzenleme, filtreleme |
+| [translate-app](https://github.com/hakanackgz/translate-app) | Redux Toolkit Thunk ile çeviri uygulaması |
+| [flight-radar](https://github.com/hakanackgz/flight-radar) | Leaflet harita üzerinde canlı uçuş takibi, detay modalı, rota |
 
 ### 🌱 Şu an
 
