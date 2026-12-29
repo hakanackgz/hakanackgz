@@ -95,6 +95,8 @@ düşünerek geliştirmeyi önemsiyorum.
 | [flight-radar](https://github.com/hakanackgz/flight-radar) | Leaflet harita üzerinde canlı uçuş takibi, detay modalı, rota |
 | [chat-app-firebase](https://github.com/hakanackgz/chat-app-firebase) | Firebase Auth + Firestore ile gerçek zamanlı sohbet |
 | [twitter-clone-firebase](https://github.com/hakanackgz/twitter-clone-firebase) | Firebase ile Twitter klonu (giriş, tweet, beğeni, düzenleme) |
+| [covid-map](https://github.com/hakanackgz/covid-map) | Covid-19 istatistik haritası + Jest / RTL birim testleri |
+| [ice-cream-app](https://github.com/hakanackgz/ice-cream-app) | Dondurma sipariş uygulaması + Jest / RTL testleri |
 
 ### 🌱 Şu an
 
