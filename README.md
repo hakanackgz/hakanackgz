@@ -99,6 +99,8 @@ düşünerek geliştirmeyi önemsiyorum.
 | [ice-cream-app](https://github.com/hakanackgz/ice-cream-app) | Dondurma sipariş uygulaması + Jest / RTL testleri |
 | [car-rental](https://github.com/hakanackgz/car-rental) | TypeScript ile araç kataloğu, filtreleme ve sayfalama |
 | [note-app-ts](https://github.com/hakanackgz/note-app-ts) | TypeScript + Redux Toolkit ile etiketli Markdown not uygulaması |
+| [hotels-tanstack](https://github.com/hakanackgz/hotels-tanstack) | TanStack Query + Express ile otel listeleme, filtreleme ve ekleme |
+| [shoes-app](https://github.com/hakanackgz/shoes-app) | TanStack Query + Express + MongoDB, JWT ile giriş ve admin paneli |
 
 ### 🌱 Şu an
 
