@@ -97,6 +97,8 @@ düşünerek geliştirmeyi önemsiyorum.
 | [twitter-clone-firebase](https://github.com/hakanackgz/twitter-clone-firebase) | Firebase ile Twitter klonu (giriş, tweet, beğeni, düzenleme) |
 | [covid-map](https://github.com/hakanackgz/covid-map) | Covid-19 istatistik haritası + Jest / RTL birim testleri |
 | [ice-cream-app](https://github.com/hakanackgz/ice-cream-app) | Dondurma sipariş uygulaması + Jest / RTL testleri |
+| [car-rental](https://github.com/hakanackgz/car-rental) | TypeScript ile araç kataloğu, filtreleme ve sayfalama |
+| [note-app-ts](https://github.com/hakanackgz/note-app-ts) | TypeScript + Redux Toolkit ile etiketli Markdown not uygulaması |
 
 ### 🌱 Şu an
 
